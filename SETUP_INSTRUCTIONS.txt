@@ -1,0 +1,62 @@
+
+PRIVACY-PRESERVING ML DEMO - SETUP INSTRUCTIONS
+
+
+REQUIREMENTS:
+- Python 3.8 or higher
+- pip (Python package manager)
+
+
+INSTALLATION STEPS:
+
+
+Step 1: Open Terminal/Command Prompt
+   - Navigate to the project directory:
+     cd "D:\privacy_demo"
+
+Step 2: Install Required Dependencies
+   
+   pip install -r requirements.txt
+   
+   This will install:
+   - streamlit (Web interface framework)
+   - numpy (Numerical computation library)
+   - tenseal (Homomorphic encryption library)
+
+Step 3: Verify Installation
+   Check if packages are installed correctly:
+   
+   pip list | findstr "streamlit numpy tenseal"
+
+
+RUNNING THE APPLICATION:
+
+
+Step 1: Start the Application
+   Run the following command in the project directory:
+   
+   streamlit run app.py
+
+Step 2: Access the Demo
+   - The application will automatically open in your default web browser
+   - If it does not open automatically, navigate to: http://localhost:8501
+   - You should see the "Privacy-Preserving ML Demo" interface
+
+Step 3: Using the Demo
+   1. Enter 5 health feature values (or use the default values)
+   2. Click "Run Prediction (Both Pipelines)" button
+   3. View the side-by-side comparison of plaintext vs encrypted pipelines
+   4. Observe how both produce identical results
+
+
+DEFAULT TEST VALUES:
+
+
+Age: 55
+Cholesterol: 240
+Blood Pressure: 130
+Max HR: 150
+Oldpeak: 2.3
+
+These values should produce a high-risk score (approximately 0.999)
+
